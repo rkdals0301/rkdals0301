@@ -68,6 +68,13 @@
 
 ---
 
+## Selected Public Projects
+
+- [Culture Walk](https://github.com/rkdals0301/culture-walk) · Explore Korean festivals, exhibitions, and cultural events on a map.
+- [Lost Ark Info](https://github.com/rkdals0301/loa) · Browse character, guild, auction, and market pages in a Next.js app.
+- [Pamuk](https://github.com/rkdals0301/pamuk) · Browse recipes and ingredients in a Vue app.
+- [Coding Test Solutions](https://github.com/rkdals0301/coding-test) · Online judge practice and submitted solutions.
+
 ## 📊 GitHub Analytics
 
 <p align="center">
